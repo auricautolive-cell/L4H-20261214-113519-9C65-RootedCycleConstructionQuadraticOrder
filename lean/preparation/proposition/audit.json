@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "t 等于一时 k 为二，公式给四十一与直接构造相同",
+      "clause": "source-claim",
+      "conclusion": "精确基数为六乘 k 平方加七乘 k 加三，与第四页末段相同",
+      "definitions": "Option 表示公共根，和类型两支给出圈内的非根顶点与新增叶",
+      "dependencies": "使用 Option、积与和类型的基数，按式七替换参数后化简",
+      "hypotheses": "正 t 确保每圈保留 n 减一的非根大小并排除截断异常",
+      "nonvacuity": "小参数有一根、三十四个圈内非根点和六叶，确为四十一",
+      "quantifiers": "量化全部正自然数 t，并取 k 等于三乘 t 平方减一",
+      "scope_and_credit": "原文第四页末段先数根、圈内非根与叶，再将结果用 k 表示",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "38046b7100f13f27246f19842a8de8b787513458f270db6335098e11f4f30b9c",
+  "repository": "lean4human/L4H-20261214-113519-9C65-RootedCycleConstructionQuadraticOrder",
+  "reviewer_operation": "site-review-W3mWX-7TtNlJfdhe9Y6zEuJljE-pKVtuOZeOEG4Pcj4",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "量化全部正自然数 t，并取 k 等于三乘 t 平方减一。Option 表示公共根，和类型两支给出圈内的非根顶点与新增叶。正 t 确保每圈保留 n 减一的非根大小并排除截断异常。精确基数为六乘 k 平方加七乘 k 加三，与第四页末段相同。t 等于一时 k 为二，公式给四十一与直接构造相同。小参数有一根、三十四个圈内非根点和六叶，确为四十一。使用 Option、积与和类型的基数，按式七替换参数后化简。原文第四页末段先数根、圈内非根与叶，再将结果用 k 表示",
+  "source_digest": "d3c18a955069a34a1c9b13972d81d93e179422e445d1e76ca4e7478ec7dc347f",
+  "target_id": "proposition"
+}

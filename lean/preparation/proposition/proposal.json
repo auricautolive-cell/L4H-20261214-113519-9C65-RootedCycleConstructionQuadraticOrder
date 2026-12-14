@@ -1,0 +1,75 @@
+{
+  "clauses": [
+    {
+      "excerpt": "quadratic",
+      "id": "source-claim",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  ∀ t : ℕ, 0 < t →\n    let n := soltesGeneratedN t\n    let k := soltesGeneratedK t\n    let r := soltesGeneratedR t\n    Fintype.card (BouquetVertex k n r) = 6*k^2 + 7*k + 3",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-b2072b97977e9d5275ebc3c0f7c22e46082252f0",
+  "reading": {
+    "en": {
+      "contribution": "The formula gives the exact total using the number of allowable deletions.",
+      "credit": "Andrey A. Dobrynin, On the Successive Removal of Šoltés Vertices, first arXiv edition, December 2026.",
+      "motivation": "The formula gives the exact total using the number of allowable deletions.",
+      "statement": "The family from Equation 7 has exactly $6k^2+7k+3$ vertices, where $k=3t^2-1$ is the number that can be deleted.",
+      "title": "Quadratic order of the explicit Wiener-index preserving construction"
+    },
+    "zh": {
+      "contribution": "公式给出总顶点数与可删顶点数的确切关系。",
+      "credit": "Andrey A. Dobrynin，关于逐步删除 Šoltés 顶点的研究，二〇二六年十二月 arXiv 首版。",
+      "motivation": "公式给出总顶点数与可删顶点数的确切关系。",
+      "statement": "式七给出的图恰含 $6k^2+7k+3$ 个顶点，其中 $k=3t^2-1$ 为可删顶点数。",
+      "title": "保持维纳指数的显式构造的二次顶点数"
+    }
+  },
+  "repository": "lean4human/L4H-20261214-113519-9C65-RootedCycleConstructionQuadraticOrder",
+  "review_scope": {
+    "boundary_cases": "The full deletion and the empty deletion are both included when the claim quantifies subsets. Positive size restrictions are indicated in the target.",
+    "correspondence": {
+      "conclusion": "The family from Equation 7 has exactly $6k^2+7k+3$ vertices, where $k=3t^2-1$ is the number that can be deleted.",
+      "correspondence": "The formula gives the exact total using the number of allowable deletions.",
+      "definitions": "The source parameters and closed formulas use the same cycle size, deletion position and number of branches as the written constructions.",
+      "hypotheses": "All graphs are finite, simple and undirected. A deletion gives the induced graph on the remaining vertices. Distances are taken within the stated connected graph.",
+      "reviewer": "site-review-W3mWX-7TtNlJfdhe9Y6zEuJljE-pKVtuOZeOEG4Pcj4",
+      "scope": "Page 4, Section 5, final paragraph on graph order",
+      "source_statement": "quadratic"
+    },
+    "dependencies": "Mathlib finite simple graphs, graph distance, graph isomorphism, finite types and sums.",
+    "domains": "Finite simple graphs and integer or natural-number parameters.",
+    "nonvacuity": "The eleven-cycle gives a known instance of the deletion property. The smallest displayed constructed graph has forty-one vertices.",
+    "preparer": "site-publication-b2072b97977e9d5275ebc3c0f7c22e46082252f0",
+    "reviewer": "site-review-W3mWX-7TtNlJfdhe9Y6zEuJljE-pKVtuOZeOEG4Pcj4",
+    "source_sha256": "d3c18a955069a34a1c9b13972d81d93e179422e445d1e76ca4e7478ec7dc347f",
+    "target_digest": "e8e69ca62a36439909f8a28ff60d8ec4953f64d91d896ce8ae53978ad2b7fe3b"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Andrey A. Dobrynin"
+    ],
+    "locator": "Page 4, Section 5, final paragraph on graph order",
+    "path": "README.md",
+    "prior_credit": "Andrey A. Dobrynin, On the Successive Removal of Šoltés Vertices, first arXiv edition, December 2026.",
+    "revision": "b2072b97977e9d5275ebc3c0f7c22e46082252f0",
+    "sha256": "d3c18a955069a34a1c9b13972d81d93e179422e445d1e76ca4e7478ec7dc347f"
+  },
+  "source_digest": "d3c18a955069a34a1c9b13972d81d93e179422e445d1e76ca4e7478ec7dc347f",
+  "sources": {
+    "README.md": {
+      "sha256": "d3c18a955069a34a1c9b13972d81d93e179422e445d1e76ca4e7478ec7dc347f"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\nopen SimpleGraph\nopen scoped Sym2\n\ndef soltesGeneratedN (t : ℕ) : ℕ := 18 * t^2\n\ndef soltesGeneratedK (t : ℕ) : ℕ := 3 * t^2 - 1\n\ndef soltesGeneratedR (t : ℕ) : ℕ := 6 * t^2\n\nabbrev BouquetVertex (k n r : ℕ) :=\n  Option ((Fin k × Fin (n-1)) ⊕ Fin r)\n\ndef wishpool_target_prop : Prop :=\n  ∀ t : ℕ, 0 < t →\n    let n := soltesGeneratedN t\n    let k := soltesGeneratedK t\n    let r := soltesGeneratedR t\n    Fintype.card (BouquetVertex k n r) = 6*k^2 + 7*k + 3\n",
+    "state": "preparing",
+    "target_digest": "e8e69ca62a36439909f8a28ff60d8ec4953f64d91d896ce8ae53978ad2b7fe3b"
+  },
+  "target_id": "proposition"
+}

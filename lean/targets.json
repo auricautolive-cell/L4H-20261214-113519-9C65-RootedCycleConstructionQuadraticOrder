@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261214-113519-9C65-RootedCycleConstructionQuadraticOrder",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "e8e69ca62a36439909f8a28ff60d8ec4953f64d91d896ce8ae53978ad2b7fe3b",
+      "source": {
+        "revision": "b2072b97977e9d5275ebc3c0f7c22e46082252f0",
+        "path": "README.md",
+        "sha256": "d3c18a955069a34a1c9b13972d81d93e179422e445d1e76ca4e7478ec7dc347f",
+        "authors": [
+          "Andrey A. Dobrynin"
+        ],
+        "locator": "Page 4, Section 5, final paragraph on graph order",
+        "prior_credit": "Andrey A. Dobrynin, On the Successive Removal of Šoltés Vertices, first arXiv edition, December 2026."
+      },
+      "reading": {
+        "en": {
+          "statement": "The family from Equation 7 has exactly $6k^2+7k+3$ vertices, where $k=3t^2-1$ is the number that can be deleted.",
+          "title": "Quadratic order of the explicit Wiener-index preserving construction",
+          "value": "The formula gives the exact total using the number of allowable deletions."
+        },
+        "zh": {
+          "statement": "式七给出的图恰含 $6k^2+7k+3$ 个顶点，其中 $k=3t^2-1$ 为可删顶点数。",
+          "title": "保持维纳指数的显式构造的二次顶点数",
+          "value": "公式给出总顶点数与可删顶点数的确切关系。"
+        }
+      }
+    }
+  }
 }
